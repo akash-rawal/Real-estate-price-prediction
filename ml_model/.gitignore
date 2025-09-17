@@ -1,0 +1,54 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Virtual environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE/project files
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Data files
+*.csv
+*.tsv
+*.data
+*.dat
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pickle
+*.pkl
+*.joblib
+
+# Models (saved weights)
+*.pt
+*.pth
+*.onnx
+*.h5
+*.hdf5
+*.ckpt
+
+# Outputs
+outputs/
+results/
+checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
